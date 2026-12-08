@@ -1,0 +1,67 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>源観 Genkan | 個人セッション</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}:root{--orange:#F2A93B;--cream:#FFFBF2;--line:#F0E2C0}
+body{margin:0;font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;color:#3D3A34;background:var(--cream);line-height:1.9}
+header{position:sticky;top:0;z-index:20;background:rgba(255,251,242,.97);border-bottom:1px solid var(--line)}
+.topbar{max-width:1120px;margin:0 auto;padding:14px 20px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:900}.logo small{display:block;font-size:11px;letter-spacing:.35em;color:#B98A1A}
+nav{max-width:1120px;margin:0 auto;padding:0 20px 12px;display:flex;flex-wrap:wrap;gap:8px}
+nav button{border:1px solid #EAD9A8;background:#fff;padding:9px 14px;border-radius:999px;cursor:pointer;font-family:inherit;font-weight:700;font-size:13px}
+nav button.active{background:var(--orange);color:#fff}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px 60px}
+.hero{margin:22px 0;background:linear-gradient(135deg,#FFF3C4,#FFE9B8 45%,#DCEFF5);border-radius:28px;padding:36px 32px}
+h1{font-size:36px;line-height:1.35;margin:14px 0}h2{font-size:24px;margin:40px 0 12px;display:flex;gap:10px;align-items:center}h2:before{content:"";width:10px;height:28px;background:var(--orange);border-radius:99px}
+.card{background:#fff;border:1px solid #F2E6C6;border-radius:22px;padding:20px;box-shadow:0 8px 22px rgba(0,0,0,.04);margin:12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.grid{grid-template-columns:1fr}h1{font-size:28px}}
+.pill{display:inline-block;background:#FFF3C4;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;margin:2px}
+.btn{display:inline-block;background:linear-gradient(135deg,#F2A93B,#E88A1A);color:#fff;padding:13px 22px;border-radius:999px;font-weight:900;border:0;cursor:pointer;box-shadow:0 8px 18px rgba(242,169,59,.35);text-decoration:none}
+.btn2{display:inline-block;background:#fff;border:1.5px solid var(--orange);color:#7A5A12;padding:11px 18px;border-radius:999px;font-weight:900;cursor:pointer;text-decoration:none}
+.page{display:none}.page.active{display:block}
+input,textarea,select{width:100%;padding:12px;border:1.5px solid #EBDDC0;border-radius:14px;margin:6px 0 12px;font-size:15px;font-family:inherit}
+table{width:100%;border-collapse:collapse}td,th{border:1px solid #F0E2C0;padding:10px;text-align:left}th{background:#FFF3C4}
+.timer{font-size:72px;text-align:center;font-weight:900;color:#E08A00}.phase{font-size:20px;text-align:center;font-weight:700}
+.small{font-size:13px;color:#999}footer{text-align:center;color:#AAA;font-size:12px;padding:20px}.kicker{font-size:12px;letter-spacing:.2em;color:#B98A1A;font-weight:900}
+.note-hero{background:#3D3A34;color:#fff;border-radius:22px;padding:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
+</style></head><body>
+<header><div class="topbar"><div class="logo">源観 <span style="font-size:14px">GENKAN</span><small>いま ここ ひとつ</small></div><div><button class="btn" onclick="go('exp')">60秒体験</button></div></div>
+<nav id="nav"><button data-p="home" class="active">HOME</button><button data-p="genkan">源観とは</button><button data-p="session">個人セッション</button><button data-p="breathing">呼吸・マインドフルネス</button><button data-p="articles">Articles</button><button data-p="exp">60秒体験</button><button data-p="contact">問い合わせ</button><button data-p="notice">Notice</button></nav></header>
+<div class="wrap">
+<section id="home" class="page active">
+<div class="hero"><span class="kicker">源観 — GENKAN</span><h1>頭では分かっているのに、動けない。<br>決める前に、60秒だけ呼吸で戻る。</h1><p>源観は、悩みを足して解決するのではなく、もとの状態に戻ってから見るための場所です。</p><p><button class="btn" onclick="go('session')">個人セッションに申し込む →</button> &nbsp; <button class="btn2" onclick="go('exp')">60秒シンコキュウを試す</button></p></div>
+<div class="grid"><div class="card"><span class="kicker">PROMISE</span><h3>3つの約束</h3><p>① 直さない・正さない・煽らない<br>② 整えるのではなく、戻る<br>③ 判断しないで、ただ見る</p></div><div class="card"><span class="kicker">START HERE</span><h3>まず60秒、試す</h3><p>いきなり申し込みは重い。まず60秒試して、少しでも変わったら、それが「戻る」です。</p><p><button class="btn2" onclick="go('exp')">体験してみる</button></p></div></div>
+<h2>悩みから記事で探す</h2><p>記事は note で読めます。ここから note へ飛びます。</p><div class="grid">
+<div class="card"><span class="pill">自信がない</span><h3>自信がないまま、始めてもいい</h3><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">幸せとは</span><h3>幸せとは、ひとつの形じゃない</h3><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">自分の強み</span><h3>強みは積み重ねの中から見つかる</h3><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">呼吸</span><h3>PCを見ると息が止まる</h3><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div></div>
+</section>
+<section id="genkan" class="page"><h2>源観とは</h2><div class="card"><p style="font-size:20px"><b>源</b> = もとのところに戻る　<b>観</b> = はっきりと見る</p><p>つまり「<b>戻って、見る</b>」ことです。</p><div style="background:#FFFBF2;border:1px dashed #E8C97A;border-radius:16px;padding:16px;line-height:2">源観（全体像）<br>├ 個人セッション：コーチング / カウンセリング<br>└ 解決方法：呼吸 / マインドフルネス<br>&nbsp;&nbsp;&nbsp;└ 呼吸の研究分野：MA-I</div></div></section>
+<section id="session" class="page"><h2>個人セッション</h2><div class="card"><h3>こんな方へ</h3><p>・分かっているのに、最初の一歩が出ない<br>・続かなくて、自分を責めてしまう<br>・ノウハウを増やしても、同じ場所で止まる</p><h3>セッションでやること</h3><p>悩みを掘るのではなく、まず状態を見る。呼吸と姿勢で60秒戻ってから、話す。次の一歩を1つだけ決めて帰る。</p><h3>コーチング / カウンセリング</h3><table><tr><th></th><th>コーチング</th><th>カウンセリング</th></tr><tr><td>向いているとき</td><td>進みたい方向はあるのに止まる</td><td>心が重くて、まず聴いてほしい</td></tr><tr><td>中心</td><td>未来の一歩・決断</td><td>今の気持ち・体験の整理</td></tr></table><p>流れ：問い合わせ → 日程調整 → 初回60分 / ZOOM → 次の一歩を1つ決める</p><p><button class="btn" onclick="go('contact')">問い合わせへ →</button></p></div></section>
+<section id="breathing" class="page"><h2>呼吸とマインドフルネス</h2><div class="card"><p>解決方法は2つだけ：<b>呼吸</b>と<b>マインドフルネス</b>。呼吸は <b>MA-I Breathing Laboratory</b> の研究分野です。</p><div style="background:#FFF3C4;border-radius:16px;padding:16px;text-align:center"><b>60秒シンコキュウ</b><br><span style="font-size:20px;font-weight:900">吐く6秒 → 止まる1秒 → 吸う4秒 → 止まる1秒</span><br>12秒 × 5回 = 60秒で戻る。順序は吐くが先。</div><p><button class="btn" onclick="go('exp')">60秒体験を試す →</button></p></div></section>
+<section id="articles" class="page"><h2>Articles</h2><p>Genkan の Articles は、note で書いている記事への入口です。1キーワード = 1記事で、note でどんどん増やしています。ここではデプロイなしで増やせます。</p>
+<div class="note-hero"><div><div style="font-size:22px;font-weight:900">note で記事一覧を見る</div><div style="opacity:.8">note.com/mai_breathinglab — 1記事 = 1キーワードで増やしています</div></div><a class="btn" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で記事一覧を見る →</a></div>
+<h2>キーワードから探す</h2><div class="grid">
+<div class="card"><span class="pill">自信がない</span><h3>自信がない</h3><p>自信がないのは努力不足じゃない。仕組みと、まず1つの確認。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">自信を持つ</span><h3>自信を持つ / 自信を持つ方法</h3><p>自信を持つ方法は1つじゃない。合うものを小さく試す。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">幸せとは</span><h3>幸せとは</h3><p>幸せとは、ひとつの形じゃない。続く状態として育つ。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">幸せ お金</span><h3>幸せ お金</h3><p>お金は額じゃなく、使い方と安心感。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">自分の強み</span><h3>自分の強み</h3><p>強みは探すものじゃなく、積み重ねの中から見つかる。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">呼吸</span><h3>呼吸 / シンコキュウ</h3><p>PCを見ると息が止まる。まず吐き切ることから。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+<div class="card"><span class="pill">マインドフルネス</span><h3>マインドフルネス</h3><p>マインドフルネスとは、ただ見ること。</p><p><span class="pill">Pillar</span><span class="pill">悩み</span><span class="pill">実践</span><span class="pill">体験</span></p><a class="btn2" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で読む →</a></div>
+</div>
+<div class="card"><h3>記事の読み方</h3><p>1記事 = 1キーワード。型は同じです：問い → 即答 → 安心の一文 → 仕組みのほどき → 60秒で戻る → 今日できる1つだけ → 次への導線</p><p>記事の最後には、必ず Genkan 個人セッションと60秒シンコキュウへの導線があります。</p><p><button class="btn" onclick="go('contact')">個人セッションに申し込む →</button> &nbsp; <button class="btn2" onclick="go('exp')">60秒体験を試す</button></p></div>
+</section>
+<section id="exp" class="page"><h2>60秒シンコキュウ体験</h2><div class="card"><div class="timer" id="timer">60</div><div class="phase" id="phase">スタートを押してね</div><p style="text-align:center"><button class="btn" id="startBtn">60秒スタート</button> &nbsp; <button class="btn2" id="resetBtn">リセット</button></p><p>体験前後でチェック：①息の吸いやすさ ②肩やみぞおちの力み ③頭の中のざわつき</p></div></section>
+<section id="contact" class="page"><h2>問い合わせ・申し込み</h2><div class="card"><p>申し込んだら必ず継続しなければいけないわけではありません。初回で合う・合わないを確認します。</p><label>名前<input></label><label>メール<input></label><label>希望<select><option>コーチング</option><option>カウンセリング</option><option>どちらか分からない</option></select></label><label>今、一番止まっていること<textarea rows="3"></textarea></label><label>希望日時<input placeholder="例：第1希望 12/15 14:00"></label><button class="btn" onclick="alert('送信内容を確認しました。ありがとうございます。こちらから連絡します。')">送信する</button><p class="small">※ デモフォームです。実際に使うときは Googleフォーム / メールに差し替えます。</p></div></section>
+<section id="notice" class="page"><h2>Notice</h2><div class="card"><p>本サイトのセッションは医療行為・治療・診断ではありません。心身の疾患や症状の改善・治癒を保証するものではありません。体調に不安がある場合は医師への相談をおすすめします。</p><p><b>清水竜馬 / MA-I Breathing Laboratory</b><br>呼吸の研究所。いま ここ ひとつ。</p></div></section>
+</div><footer>源観 Genkan — いま ここ ひとつ</footer>
+<script>
+function go(id){document.querySelectorAll('.page').forEach(e=>e.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.p===id));window.scrollTo(0,0)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>go(b.dataset.p));
+let t=null,sec=60;const phases=[[0,'吐く 6秒'],[6,'止まる 1秒'],[7,'吸う 4秒'],[11,'止まる 1秒']];
+function tick(){if(sec<=0){document.getElementById('phase').textContent='60秒、戻りました。';clearInterval(t);return}sec--;document.getElementById('timer').textContent=sec;let p=(60-sec)%12;let label='';for(let x of phases){if(p>=x[0])label=x[1]}document.getElementById('phase').textContent=label+' — 残り '+sec+'秒'}
+document.getElementById('startBtn').onclick=()=>{clearInterval(t);sec=60;document.getElementById('timer').textContent=60;t=setInterval(tick,1000)};
+document.getElementById('resetBtn').onclick=()=>{clearInterval(t);sec=60;document.getElementById('timer').textContent=60;document.getElementById('phase').textContent='スタートを押してね'};
+</script></body></html>
