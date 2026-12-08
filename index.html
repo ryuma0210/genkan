@@ -36,7 +36,6 @@ input,textarea,select{width:100%;padding:12px;border:1.5px solid #EBDDC0;border-
 table{width:100%;border-collapse:collapse}td,th{border:1px solid #F0E2C0;padding:10px;text-align:left}th{background:#FFF3C4}
 .timer{font-size:72px;text-align:center;font-weight:900;color:#E08A00}.phase{font-size:20px;text-align:center;font-weight:700}
 .small{font-size:13px;color:#999}footer{text-align:center;color:#AAA;font-size:12px;padding:20px}.kicker{font-size:12px;letter-spacing:.2em;color:#B98A1A;font-weight:900}
-.note-hero{background:#3D3A34;color:#fff;border-radius:22px;padding:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px}
 </style></head><body>
 <header><div class="topbar"><div class="logo">源観 <span style="font-size:14px">GENKAN</span><small>いま ここ ひとつ</small></div><div><button class="btn" onclick="go('exp')">60秒体験</button></div></div>
 <nav id="nav"><button data-p="home" class="active">HOME</button><button data-p="genkan">源観とは</button><button data-p="session">個人セッション</button><button data-p="breathing">呼吸・マインドフルネス</button><button data-p="articles">Articles</button><button data-p="exp">60秒体験</button><button data-p="contact">問い合わせ</button><button data-p="notice">Notice</button></nav></header>
@@ -53,13 +52,9 @@ table{width:100%;border-collapse:collapse}td,th{border:1px solid #F0E2C0;padding
 <section id="genkan" class="page"><h2>源観とは</h2><div class="card"><p style="font-size:20px"><b>源</b> = もとのところに戻る　<b>観</b> = はっきりと見る</p><p>つまり「<b>戻って、見る</b>」ことです。</p><div style="background:#FFFBF2;border:1px dashed #E8C97A;border-radius:16px;padding:16px;line-height:2">源観（全体像）<br>├ 個人セッション：コーチング / カウンセリング<br>└ 解決方法：呼吸 / マインドフルネス<br>&nbsp;&nbsp;&nbsp;└ 呼吸の研究分野：MA-I</div></div></section>
 <section id="session" class="page"><h2>個人セッション</h2><div class="card"><h3>こんな方へ</h3><p>・分かっているのに、最初の一歩が出ない<br>・続かなくて、自分を責めてしまう<br>・ノウハウを増やしても、同じ場所で止まる</p><h3>セッションでやること</h3><p>悩みを掘るのではなく、まず状態を見る。呼吸と姿勢で60秒戻ってから、話す。次の一歩を1つだけ決めて帰る。</p><h3>コーチング / カウンセリング</h3><table><tr><th></th><th>コーチング</th><th>カウンセリング</th></tr><tr><td>向いているとき</td><td>進みたい方向はあるのに止まる</td><td>心が重くて、まず聴いてほしい</td></tr><tr><td>中心</td><td>未来の一歩・決断</td><td>今の気持ち・体験の整理</td></tr></table><p>流れ：問い合わせ → 日程調整 → 初回60分 / ZOOM → 次の一歩を1つ決める</p><p><button class="btn" onclick="go('contact')">問い合わせへ →</button></p></div></section>
 <section id="breathing" class="page"><h2>呼吸とマインドフルネス</h2><div class="card"><p>解決方法は2つだけ：<b>呼吸</b>と<b>マインドフルネス</b>。呼吸は <b>MA-I Breathing Laboratory</b> の研究分野です。</p><div style="background:#FFF3C4;border-radius:16px;padding:16px;text-align:center"><b>60秒シンコキュウ</b><br><span style="font-size:20px;font-weight:900">吐く6秒 → 止まる1秒 → 吸う4秒 → 止まる1秒</span><br>12秒 × 5回 = 60秒で戻る。順序は吐くが先。</div><p><button class="btn" onclick="go('exp')">60秒体験を試す →</button></p></div></section>
-<section id="articles" class="page"><h2>Articles</h2><p>Genkan の Articles は、note で書いている記事への入口です。1キーワード = 1記事で、note でどんどん増やしています。ここではデプロイなしで増やせます。</p>
-<div class="note-hero"><div><div style="font-size:22px;font-weight:900">note で記事一覧を見る</div><div style="opacity:.8">note.com/mai_breathinglab — 1記事 = 1キーワードで増やしています</div></div><a class="btn" href="https://note.com/mai_breathinglab" target="_blank" rel="noopener">note で記事一覧を見る →</a></div>
+<section id="articles" class="page"><h2>Articles</h2>
 <h2>キーワードから探す</h2>
-<p style="font-size:13px;color:#888">※ この一覧はスプレッドシートから（行を増やすと自動で反映）読み込んでいます。リンクを変えたいときは、スプレッドシートを直すだけです。</p>
-<div id="sheetStatus" style="font-size:13px;color:#999;margin:8px 0">読み込み中…</div>
 <div class="grid" id="articlesGrid"></div>
-<div class="card"><h3>記事の読み方</h3><p>1記事 = 1キーワード。型は同じです：問い → 即答 → 安心の一文 → 仕組みのほどき → 60秒で戻る → 今日できる1つだけ → 次への導線</p><p>記事の最後には、必ず Genkan 個人セッションと60秒シンコキュウへの導線があります。</p><p><button class="btn" onclick="go('contact')">個人セッションに申し込む →</button> &nbsp; <button class="btn2" onclick="go('exp')">60秒体験を試す</button></p></div>
 </section>
 <section id="exp" class="page"><h2>60秒シンコキュウ体験</h2><div class="card"><div class="timer" id="timer">60</div><div class="phase" id="phase">スタートを押してね</div><p style="text-align:center"><button class="btn" id="startBtn">60秒スタート</button> &nbsp; <button class="btn2" id="resetBtn">リセット</button></p><p>体験前後でチェック：①息の吸いやすさ ②肩やみぞおちの力み ③頭の中のざわつき</p></div></section>
 <section id="contact" class="page"><h2>問い合わせ・申し込み</h2><div class="card"><p>申し込んだら必ず継続しなければいけないわけではありません。初回で合う・合わないを確認します。</p><label>名前<input></label><label>メール<input></label><label>希望<select><option>コーチング</option><option>カウンセリング</option><option>どちらか分からない</option></select></label><label>今、一番止まっていること<textarea rows="3"></textarea></label><label>希望日時<input placeholder="例：第1希望 12/15 14:00"></label><button class="btn" onclick="alert('送信内容を確認しました。ありがとうございます。こちらから連絡します。')">送信する</button><p class="small">※ デモフォームです。実際に使うときは Googleフォーム / メールに差し替えます。</p></div></section>
@@ -73,63 +68,48 @@ function tick(){if(sec<=0){document.getElementById('phase').textContent='60秒�
 document.getElementById('startBtn').onclick=()=>{clearInterval(t);sec=60;document.getElementById('timer').textContent=60;t=setInterval(tick,1000)};
 document.getElementById('resetBtn').onclick=()=>{clearInterval(t);sec=60;document.getElementById('timer').textContent=60;document.getElementById('phase').textContent='スタートを押してね'};
 </script>
-<script>
-// ===== 【ここだけ】スプレッドシートのURLを貼る =====
-// 作り方：
-// 1. Googleスプレッドシートで「Genkan Articles」シートを作る
-//    列： keyword | title | description | note_url | type
-// 2. ファイル → 共有 → ウェブに公開 → CSVで公開 → 出てきたURLをコピー
-// 3. 下の "" の中に貼る
-const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/1ZIkw137XTu7hmzFfWlLqZyA8e7wmgRWf5h-bgvkTX4A/export?format=csv&gid=0"; // 例： https://docs.google.com/spreadsheets/d/XXXX/export?format=csv
-// ===== ここまで =====
 
+
+<script>
+const SHEET_ID = "1ZIkw137XTu7hmzFfWlLqZyA8e7wmgRWf5h-bgvkTX4A";
 const DEFAULT_ARTICLES = [
-  {keyword:"自信がない", title:"自信がない", description:"自信がないのは努力不足じゃない。仕組みと、まず1つの確認。", note_url:"https://note.com/search?q=自信がない", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"自信を持つ", title:"自信を持つ / 自信を持つ方法", description:"自信を持つ方法は1つじゃない。合うものを小さく試す。", note_url:"https://note.com/search?q=自信を持つ", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"幸せとは", title:"幸せとは", description:"幸せとは、ひとつの形じゃない。続く状態として育つ。", note_url:"https://note.com/search?q=幸せとは", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"幸せ お金", title:"幸せ お金", description:"お金は額じゃなく、使い方と安心感。", note_url:"https://note.com/search?q=幸せ%20お金", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"自分の強み", title:"自分の強み", description:"強みは探すものじゃなく、積み重ねの中から見つかる。", note_url:"https://note.com/search?q=自分の強み", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"呼吸", title:"呼吸 / シンコキュウ", description:"PCを見ると息が止まる。まず吐き切ることから。", note_url:"https://note.com/search?q=呼吸%20MA-I", type:"Pillar / 悩み / 実践 / 体験"},
-  {keyword:"マインドフルネス", title:"マインドフルネス", description:"マインドフルネスとは、ただ見ること。", note_url:"https://note.com/search?q=マインドフルネス", type:"Pillar / 悩み / 実践 / 体験"},
+  {keyword:"深呼吸", title:"逆効果になる呼吸", description:"「深呼吸しよう」として胸ばかり膨らんでいませんか？ 逆効果になる呼吸と、肋骨・背中を使う呼吸の違い", note_url:"https://note.com/mai_breathinglab/n/nbaf40147c2d3", type:"Pillar / 呼吸 / 深呼吸"},
+  {keyword:"古武道", title:"古武道", description:"上半身に集まったエネルギーを「下」へ降ろす——古武道の身体操作と神経科学が交差する60秒の切り替え", note_url:"https://note.com/mai_breathinglab/n/n460317231763", type:"Pillar / 古武道 / 丹田 / 呼吸法"},
+  {keyword:"HRV", title:"HRV", description:"「1分間に6回」の呼吸が脳のパフォーマンスを変える—HRV（心拍変動）から見る60秒の切り替え術", note_url:"https://note.com/mai_breathinglab/n/ne9660ab21349", type:"Pillar / HRV / パフォーマンス / 体験"},
+  {keyword:"心のフリーズ", title:"心のフリーズ", description:"仕事はこなせるのに、なぜか心が動かない。「心のフリーズ」から抜け出す60秒のアプローチ", note_url:"https://note.com/mai_breathinglab/n/n6def40e643d4", type:"Pillar / 心のフリーズ"},
+  {keyword:"脳のリソース", title:"脳のリソース", description:"「もっと集中しなければ」と力むほど、思考の余白が減っていく——脳のリソースを取り戻す60秒の切り替え", note_url:"https://note.com/mai_breathinglab/n/n0bc1388319f1", type:"Pillar / 集中 / 思考の余白"},
+  {keyword:"間", title:"間", description:"なぜ「頑張るほど」判断が鈍るのか？ 画面の前で息を止める“スクリーン無呼吸”と、60秒の「間（MA-I）」", note_url:"https://note.com/mai_breathinglab/n/nef1ff0e94785", type:"Pillar / 間 / スクリーン / 息"},
+  {keyword:"いまここ", title:"いまここ", description:"何も足さなくていい、何も直さなくていい", note_url:"https://note.com/mai_breathinglab/n/n129784252497", type:"Pillar / いまここ"},
+  {keyword:"朝の呼吸", title:"朝の呼吸", description:"朝の1分呼吸 — 起きたら、まずひと呼吸", note_url:"https://note.com/mai_breathinglab/n/n3ad4db21b1e1", type:"Pillar / 朝の呼吸"},
 ];
 function renderHome(list){
   const g=document.getElementById('homeGrid'); if(!g) return;
-  const top=list.slice(0,4);
-  g.innerHTML=top.map(a=>`<div class="card"><span class="pill">${a.keyword||''}</span><h3>${a.title||''}</h3><a class="btn2" href="${a.note_url||'https://note.com/mai_breathinglab'}" target="_blank" rel="noopener">note で読む →</a></div>`).join('');
+  g.innerHTML=list.slice(0,4).map(a=>`<div class="card"><span class="pill">${a.keyword||''}</span><h3>${a.title||''}</h3><a class="btn2" href="${a.note_url||'https://note.com/mai_breathinglab'}" target="_blank" rel="noopener">note で読む →</a></div>`).join('');
 }
-function renderArticles(list, fromSheet){
+function renderArticles(list){
   renderHome(list);
-  const grid=document.getElementById('articlesGrid');
-  if(!grid) return;
+  const grid=document.getElementById('articlesGrid'); if(!grid) return;
   grid.innerHTML=list.map(a=>`<div class="card"><span class="pill">${a.keyword||''}</span><h3>${a.title||''}</h3><p>${a.description||''}</p><p><span class="pill">${a.type||'Pillar / 悩み / 実践 / 体験'}</span></p><a class="btn2" href="${a.note_url||'https://note.com/mai_breathinglab'}" target="_blank" rel="noopener">note で読む →</a></div>`).join('');
-  const st=document.getElementById('sheetStatus');
-  if(st) st.textContent = fromSheet ? `スプレッドシートから（行を増やすと自動で反映） ${list.length} 件読み込みました。` : `スプレッドシート未設定のため、初期値 ${list.length} 件を表示しています。`;
 }
-function parseCSV(text){
-  const rows=[]; let row=[], val='', inQ=false;
-  for(let i=0;i<text.length;i++){const c=text[i];
-    if(c=='"'){ if(inQ && text[i+1]=='"'){val+='"'; i++;} else inQ=!inQ; }
-    else if(c==',' && !inQ){ row.push(val); val=''; }
-    else if((c=='\n'||c=='\r') && !inQ){ if(c=='\r' && text[i+1]=='\n') i++; row.push(val); rows.push(row); row=[]; val=''; }
-    else val+=c;
-  }
-  if(val||row.length) {row.push(val); rows.push(row);}
-  if(!rows.length) return [];
-  const header=rows[0].map(h=>h.trim());
-  return rows.slice(1).filter(r=>r.some(x=>x.trim()!=='')).map(r=>{
-    const o={}; header.forEach((h,idx)=>{o[h]= (r[idx]||'').trim();}); return o;
-  });
-}
-async function loadFromSheet(){
-  if(!SHEET_CSV_URL){ renderArticles(DEFAULT_ARTICLES,false); return; }
+function onSheetData(resp){
   try{
-    const res=await fetch(SHEET_CSV_URL);
-    const text=await res.text();
-    const rows=parseCSV(text);
-    const list=rows.filter(r=>r.keyword && r.note_url).map(r=>({keyword:r.keyword, title:r.title||r.keyword, description:r.description||'', note_url:r.note_url, type:r.type||'Pillar / 悩み / 実践 / 体験'}));
-    if(list.length) renderArticles(list,true); else renderArticles(DEFAULT_ARTICLES,false);
-  }catch(e){ renderArticles(DEFAULT_ARTICLES,false); }
+    const table=resp.table; const rows=table.rows||[];
+    const list=rows.map(r=>{
+      const c=r.c||[]; const v=i=> (c[i]&&c[i].v)? String(c[i].v).trim() : "";
+      return {keyword:v(0), title:v(1)||v(0), description:v(2), note_url:v(3).split("?")[0].trim(), type:v(4)||'Pillar / 悩み / 実践 / 体験'};
+    }).filter(a=>a.keyword && a.note_url);
+    if(list.length) { renderArticles(list); return; }
+  }catch(e){}
+  renderArticles(DEFAULT_ARTICLES);
 }
-loadFromSheet();
+// gviz JSONPで読み込む（file://でも Vercelでも動く）
+(function(){
+  const s=document.createElement('script');
+  s.src="https://docs.google.com/spreadsheets/d/"+SHEET_ID+"/gviz/tq?tqx=out:json&sheet=Articles&callback=onSheetData";
+  s.onerror=()=>renderArticles(DEFAULT_ARTICLES);
+  document.head.appendChild(s);
+  // 3秒で返ってこなければ初期値で表示（真っ白にしない）
+  setTimeout(()=>{ const g=document.getElementById('articlesGrid'); if(g && !g.innerHTML) renderArticles(DEFAULT_ARTICLES); }, 3000);
+})();
 </script>
 </body></html>
